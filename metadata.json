@@ -1,0 +1,6 @@
+{
+  "name": "IP PROFIT",
+  "description": "Gestão Inteligente. Lucros Reais. Inteligência financeira para empresas controlarem custos, definirem preços e aumentarem a rentabilidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
